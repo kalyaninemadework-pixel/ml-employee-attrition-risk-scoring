@@ -1,5 +1,8 @@
 # Machine Learning–Based Employee Attrition Prediction and Risk Scoring System
 
+> **[Live Interactive Dashboard](https://ml-employee-attrition-risk-scoring-27mznacxgkwiyfqmsr9aps.streamlit.app)** | **[Project Walkthrough Video](https://youtube.com/shorts/obOEMTSbq5w?si=e6Rz_ttbuO_o2aEQ)** | **[Research Paper](reports/Research_Paper.md)**
+
+
 End-to-end HR predictive analytics pipeline, model benchmark study, and interactive **Streamlit** decision-intelligence dashboard built on **1,470 employee records** (`16.12%` attrition rate).
 
 ## Key Results & Benchmarks
